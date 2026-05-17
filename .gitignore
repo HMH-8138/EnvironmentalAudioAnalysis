@@ -1,0 +1,32 @@
+# MATLAB generated files
+*.m~
+*.asv
+*.mat
+*.mexw64
+*.mexw32
+*.mexa64
+*.mexa32
+*.mex
+
+# Output files
+*.wav
+*_results*.mat
+audio_*.wav
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode
+.idea
+
+# OS specific
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
